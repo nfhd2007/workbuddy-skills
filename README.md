@@ -76,7 +76,7 @@ python scripts/build_index.py         # 更新 INDEX.md / skills.json
 
 见 [INDEX.md](INDEX.md)（自动生成）与 [skills.json](skills.json)（供脚本消费）。
 
-当前收录 4 个技能：教育类 3 个（智慧树、知到、iTEST 助手）与平台类 1 个（夸克分享技能安装器），完整列表见 [INDEX.md](INDEX.md)。技能版权归各作者，仓库根目录的 MIT 许可仅覆盖基础设施（文档、脚本、模板）。
+当前收录 4 个技能：教育类 3 个（智慧树、知到、iTEST 助手）与平台类 1 个（夸克分享技能安装器），完整列表见 [INDEX.md](INDEX.md)。技能版权归各作者，仓库根目录的 MITNC-1.0 许可仅覆盖基础设施（文档、脚本、模板）。
 
 ## 分类约定
 
@@ -103,4 +103,4 @@ python scripts/build_index.py         # 更新 INDEX.md / skills.json
 
 ## 许可与免责
 
-仓库基础文件（README、文档、脚本、模板）采用 [MIT](LICENSE)。各技能目录可自带 `LICENSE` 并保留原作者署名；**请勿将无再分发权限的第三方技能上传到本仓库**。技能由各自作者负责，使用第三方技能前请自行审查其脚本行为。
+仓库基础文件（README、文档、脚本、模板）采用 [MITNC-1.0](LICENSE)。各技能目录可自带 `LICENSE` 并保留原作者署名；**请勿将无再分发权限的第三方技能上传到本仓库**。技能由各自作者负责，使用第三方技能前请自行审查其脚本行为。
